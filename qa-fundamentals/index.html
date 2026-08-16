@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Learn the fundamentals of software testing with QAPathLab."
+  >
+
+  <title>QA Fundamentals | QAPathLab</title>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+  <header class="lesson-header">
+    <div class="container">
+
+      <a
+        class="brand"
+        href="../index.html"
+        aria-label="QAPathLab home"
+      >
+       <a class="brand" href="../index.html" aria-label="QAPathLab home">
+  <img
+    src="../assets/qapathlab-logo.svg"
+    alt="QAPathLab"
+    class="brand-logo"
+  >
+</a>
+      </a>
+
+      <a class="back-link" href="../index.html">
+        ← Back to home
+      </a>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="lesson-hero">
+      <div class="container lesson-hero-grid">
+
+        <div>
+          <p class="label">
+            QA Fundamentals • Lesson 1
+          </p>
+
+          <h1>Introduction to Software Testing</h1>
+
+          <p class="hero-copy">
+            Learn what software testing is, why it matters,
+            and how a QA engineer thinks before using any
+            testing tool.
+          </p>
+
+          <div class="lesson-meta">
+            <span>⏱ 20 minutes</span>
+            <span>● Beginner</span>
+            <span>🧪 Practice included</span>
+          </div>
+        </div>
+
+        <aside class="progress-card">
+          <small>COURSE PROGRESS</small>
+
+          <h3>Lesson 1 of 6</h3>
+
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Course progress"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="16"
+          >
+            <div></div>
+          </div>
+
+          <p>16% complete</p>
+        </aside>
+
+      </div>
+    </section>
+
+    <div class="container lesson-layout">
+
+      <nav
+        class="lesson-nav"
+        aria-label="Lesson sections"
+      >
+        <strong>In this lesson</strong>
+
+        <a href="#meaning">
+          What testing means
+        </a>
+
+        <a href="#importance">
+          Why testing matters
+        </a>
+
+        <a href="#mindset">
+          QA mindset
+        </a>
+
+        <a href="#terms">
+          Key terms
+        </a>
+
+        <a href="#practice">
+          Practice
+        </a>
+
+        <a href="#quiz">
+          Knowledge check
+        </a>
+
+        <a href="#complete">
+          Complete lesson
+        </a>
+      </nav>
+
+      <article class="lesson-content">
+
+        <section id="meaning">
+          <p class="label">
+            01 • Foundation
+          </p>
+
+          <h2>What is software testing?</h2>
+
+          <p>
+            Software testing is the process of evaluating an
+            application to discover whether it behaves as
+            expected and provides a dependable experience
+            for its users.
+          </p>
+
+          <div class="callout">
+            <strong>
+              Testing is more than finding bugs.
+            </strong>
+
+            <p>
+              A strong QA engineer prevents problems, asks
+              useful questions, identifies risks, and helps
+              the team deliver confidence.
+            </p>
+          </div>
+
+          <h3>Verification and validation</h3>
+
+          <ul>
+            <li>
+              <strong>Verification:</strong>
+              Are we building the product correctly?
+            </li>
+
+            <li>
+              <strong>Validation:</strong>
+              Are we building the correct product for the user?
+            </li>
+          </ul>
+        </section>
+
+        <section id="importance">
+          <p class="label">
+            02 • Business Value
+          </p>
+
+          <h2>Why does testing matter?</h2>
+
+          <p>
+            Defects can cause lost revenue, damaged trust,
+            security exposure, support costs, and poor customer
+            experiences. Testing gives teams information before
+            those problems reach customers.
+          </p>
+
+          <ul>
+            <li>
+              Protect the customer experience
+            </li>
+
+            <li>
+              Reduce business and technical risk
+            </li>
+
+            <li>
+              Catch issues earlier, when they are cheaper to fix
+            </li>
+
+            <li>
+              Build confidence before release
+            </li>
+          </ul>
+        </section>
+
+        <section id="mindset">
+          <p class="label">
+            03 • QA Mindset
+          </p>
+
+          <h2>How a QA engineer thinks</h2>
+
+          <p>
+            A tester explores both the expected path and the
+            unexpected conditions around it.
+          </p>
+
+          <div class="question-grid">
+            <label>What should happen?</label>
+            <label>What could go wrong?</label>
+            <label>Who might use this differently?</label>
+            <label>What happens at the boundaries?</label>
+          </div>
+        </section>
+
+        <section id="terms">
+          <p class="label">
+            04 • Vocabulary
+          </p>
+
+          <h2>Essential testing terms</h2>
+
+          <div class="term-grid">
+
+            <div>
+              <strong>Test case</strong>
+
+              <p>
+                Steps, data, and expected results used to verify
+                behavior.
+              </p>
+            </div>
+
+            <div>
+              <strong>Defect</strong>
+
+              <p>
+                A difference between expected and actual behavior.
+              </p>
+            </div>
+
+            <div>
+              <strong>Regression testing</strong>
+
+              <p>
+                Checking that existing features still work after
+                a change.
+              </p>
+            </div>
+
+            <div>
+              <strong>Test environment</strong>
+
+              <p>
+                The system, build, data, and configuration used
+                for testing.
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="practice">
+          <p class="label">
+            05 • Practice
+          </p>
+
+          <h2>Try thinking like a tester</h2>
+
+          <p>
+            Imagine a login form with email and password fields.
+            Write down five tests, including one successful
+            scenario, two negative scenarios, one boundary case,
+            and one usability observation.
+          </p>
+
+          <label
+            class="sr-only"
+            for="practiceAnswer"
+          >
+            Write your test ideas
+          </label>
+
+          <textarea
+            id="practiceAnswer"
+            rows="7"
+            placeholder="Write your test ideas here..."
+            style="
+              width: 100%;
+              padding: 15px;
+              border: 1px solid #dfe6ef;
+              border-radius: 12px;
+              resize: vertical;
+            "
+          ></textarea>
+        </section>
+
+        <section id="quiz">
+          <p class="label">
+            06 • Knowledge Check
+          </p>
+
+          <h2>Check your understanding</h2>
+
+          <form
+            class="quiz"
+            id="quizForm"
+          >
+
+            <fieldset>
+              <legend>
+                1. What is a primary purpose of software testing?
+              </legend>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q1"
+                  value="a"
+                >
+                Prove the application has no bugs
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q1"
+                  value="b"
+                >
+                Evaluate quality and provide information about risk
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q1"
+                  value="c"
+                >
+                Replace product requirements
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>
+                2. What does regression testing check?
+              </legend>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q2"
+                  value="a"
+                >
+                Existing features after a change
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q2"
+                  value="b"
+                >
+                Only brand-new features
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q2"
+                  value="c"
+                >
+                Employee performance
+              </label>
+            </fieldset>
+
+            <button type="submit">
+              Check answers
+            </button>
+
+            <div
+              class="quiz-result"
+              id="quizResult"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+          </form>
+        </section>
+
+        <section
+          class="lesson-completion"
+          id="complete"
+        >
+          <h2>Complete This Lesson</h2>
+
+          <p>
+            Finished reviewing QA Fundamentals and the knowledge
+            check? Mark the lesson complete to save your progress.
+          </p>
+
+          <button
+            class="complete-button"
+            id="completeLessonButton"
+            type="button"
+          >
+            Mark Lesson Complete
+          </button>
+
+          <p
+            class="completion-message"
+            id="completionMessage"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+
+      </article>
+    </div>
+
+  </main>
+
+  <script>
+    (() => {
+      const quizForm =
+        document.getElementById("quizForm");
+
+      const quizResult =
+        document.getElementById("quizResult");
+
+      if (!quizForm || !quizResult) {
+        return;
+      }
+
+      quizForm.addEventListener(
+        "submit",
+        (event) => {
+          event.preventDefault();
+
+          const formData =
+            new FormData(quizForm);
+
+          const score =
+            (formData.get("q1") === "b" ? 1 : 0) +
+            (formData.get("q2") === "a" ? 1 : 0);
+
+          quizResult.classList.add("show");
+
+          if (score === 2) {
+            quizResult.textContent =
+              "Excellent — 2/2 correct! You’re ready to complete the lesson.";
+
+            quizResult.style.color = "#13743c";
+            quizResult.style.background = "#e9f9f0";
+          } else {
+            quizResult.textContent =
+              `You scored ${score}/2. Review the lesson and try again.`;
+
+            quizResult.style.color = "#a12828";
+            quizResult.style.background = "#fff0f0";
+          }
+        }
+      );
+    })();
+  </script>
+
+  <script src="../script.js"></script>
+
+  <script>
+    (() => {
+      const completeButton =
+        document.getElementById(
+          "completeLessonButton"
+        );
+
+      const completionMessage =
+        document.getElementById(
+          "completionMessage"
+        );
+
+      const storageKey =
+        "qapathlab-qa-fundamentals-complete";
+
+      if (!completeButton || !completionMessage) {
+        return;
+      }
+
+      function displayCompletedState() {
+        completeButton.textContent =
+          "Lesson Completed ✓";
+
+        completeButton.classList.add(
+          "completed"
+        );
+
+        completeButton.disabled = true;
+
+        completionMessage.textContent =
+          "Great work! Your lesson progress has been saved.";
+      }
+
+      const lessonCompleted =
+        localStorage.getItem(storageKey) === "true";
+
+      if (lessonCompleted) {
+        displayCompletedState();
+      }
+
+      completeButton.addEventListener(
+        "click",
+        () => {
+          localStorage.setItem(
+            storageKey,
+            "true"
+          );
+
+          displayCompletedState();
+        }
+      );
+    })();
+  </script>
+
+</body>
+</html>

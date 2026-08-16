@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Learn manual software testing, test cases, exploratory testing, regression testing, and defect reporting with QAPathLab."
+  >
+
+  <title>Manual Testing | QAPathLab</title>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+  <header class="lesson-header">
+    <div class="container">
+
+      <a
+        class="brand"
+        href="../index.html"
+        aria-label="QAPathLab home"
+      >
+        <a class="brand" href="../index.html" aria-label="QAPathLab home">
+  <img
+    class="brand-logo"
+    src="../assets/qapathlab-logo.svg"
+    alt="QAPathLab"
+  >
+</a>
+      </a>
+
+      <a class="back-link" href="../index.html">
+        ← Back to home
+      </a>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="lesson-hero">
+      <div class="container lesson-hero-grid">
+
+        <div>
+          <p class="label">
+            Manual Testing • Lesson 2
+          </p>
+
+          <h1>Manual Testing Essentials</h1>
+
+          <p class="hero-copy">
+            Learn how professional QA engineers design test
+            scenarios, write test cases, explore applications,
+            and report defects.
+          </p>
+
+          <div class="lesson-meta">
+            <span>⏱ 30 minutes</span>
+            <span>● Beginner</span>
+            <span>🧪 Practice included</span>
+          </div>
+        </div>
+
+        <aside class="progress-card">
+  <small>COURSE PROGRESS</small>
+
+  <h3>Lesson 2 of 5</h3>
+
+  <div
+    class="progress-track"
+    id="manualProgressTrack"
+    role="progressbar"
+    aria-label="Course progress"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="20"
+  >
+    <div
+      id="manualProgressBar"
+      style="width: 20%"
+    ></div>
+  </div>
+
+  <p id="manualProgressText">
+    20% complete
+  </p>
+</aside>
+
+      </div>
+    </section>
+
+    <div class="container lesson-layout">
+
+      <nav
+        class="lesson-nav"
+        aria-label="Lesson sections"
+      >
+        <strong>In this lesson</strong>
+
+        <a href="#fundamentals">
+          Manual testing
+        </a>
+
+        <a href="#test-design">
+          Test design
+        </a>
+
+        <a href="#positive-negative">
+          Positive and negative
+        </a>
+
+        <a href="#boundaries">
+          Boundary testing
+        </a>
+
+        <a href="#testing-types">
+          Testing types
+        </a>
+
+        <a href="#defects">
+          Defect reporting
+        </a>
+
+        <a href="#practice">
+          Practice
+        </a>
+
+        <a href="#quiz">
+          Knowledge check
+        </a>
+
+        <a href="#complete">
+          Complete lesson
+        </a>
+      </nav>
+
+      <article class="lesson-content">
+
+        <section id="fundamentals">
+          <p class="label">
+            01 • Foundation
+          </p>
+
+          <h2>What is manual testing?</h2>
+
+          <p>
+            Manual testing is the process of evaluating software
+            by performing test activities without using automated
+            scripts to execute the tests.
+          </p>
+
+          <p>
+            A manual tester interacts with the application,
+            compares actual behavior with expected behavior,
+            investigates risks, and communicates findings to
+            the development team.
+          </p>
+
+          <div class="callout">
+            <strong>
+              Manual testing is not random clicking.
+            </strong>
+
+            <p>
+              Professional manual testing requires planning,
+              observation, critical thinking, documentation,
+              product knowledge, and clear communication.
+            </p>
+          </div>
+
+          <h3>What does a manual tester do?</h3>
+
+          <ul>
+            <li>Reviews requirements and acceptance criteria</li>
+            <li>Identifies test scenarios and risks</li>
+            <li>Writes and executes test cases</li>
+            <li>Performs exploratory testing</li>
+            <li>Documents and reports defects</li>
+            <li>Performs regression testing</li>
+            <li>Communicates release-quality information</li>
+          </ul>
+        </section>
+
+        <section id="test-design">
+          <p class="label">
+            02 • Test Design
+          </p>
+
+          <h2>Test scenarios and test cases</h2>
+
+          <h3>Test scenario</h3>
+
+          <p>
+            A test scenario describes a high-level area or
+            behavior that should be tested.
+          </p>
+
+          <div class="callout">
+            <strong>Example test scenario:</strong>
+
+            <p>
+              Verify that a registered user can log in to the
+              application.
+            </p>
+          </div>
+
+          <h3>Test case</h3>
+
+          <p>
+            A test case provides the detailed steps, test data,
+            conditions, and expected result needed to verify
+            behavior.
+          </p>
+
+          <div class="term-grid">
+
+            <div>
+              <strong>Test case ID</strong>
+
+              <p>
+                A unique identifier used to track the test case.
+              </p>
+            </div>
+
+            <div>
+              <strong>Preconditions</strong>
+
+              <p>
+                Conditions that must exist before testing begins.
+              </p>
+            </div>
+
+            <div>
+              <strong>Test steps</strong>
+
+              <p>
+                The actions the tester performs.
+              </p>
+            </div>
+
+            <div>
+              <strong>Test data</strong>
+
+              <p>
+                The accounts, values, or information used during
+                testing.
+              </p>
+            </div>
+
+            <div>
+              <strong>Expected result</strong>
+
+              <p>
+                The behavior the application should produce.
+              </p>
+            </div>
+
+            <div>
+              <strong>Actual result</strong>
+
+              <p>
+                The behavior observed during execution.
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="positive-negative">
+          <p class="label">
+            03 • Test Coverage
+          </p>
+
+          <h2>Positive and negative testing</h2>
+
+          <h3>Positive testing</h3>
+
+          <p>
+            Positive testing verifies that the application works
+            when users provide valid information and follow the
+            expected path.
+          </p>
+
+          <div class="callout">
+            <strong>Login example:</strong>
+
+            <p>
+              Enter a registered email address and the correct
+              password. Verify that the user successfully reaches
+              the account page.
+            </p>
+          </div>
+
+          <h3>Negative testing</h3>
+
+          <p>
+            Negative testing verifies that the application handles
+            invalid information, unexpected actions, and error
+            conditions correctly.
+          </p>
+
+          <ul>
+            <li>Enter an incorrect password</li>
+            <li>Submit an empty email address</li>
+            <li>Enter an invalid email format</li>
+            <li>Attempt to log in with an unknown account</li>
+            <li>Click the login button repeatedly</li>
+          </ul>
+        </section>
+
+        <section id="boundaries">
+          <p class="label">
+            04 • Boundary Testing
+          </p>
+
+          <h2>Test the edges</h2>
+
+          <p>
+            Boundary-value testing focuses on values at, directly
+            below, and directly above an allowed limit. Defects
+            frequently occur around these boundaries.
+          </p>
+
+          <div class="callout">
+            <strong>Password example:</strong>
+
+            <p>
+              If a password must contain between 8 and 20
+              characters, test 7, 8, 9, 19, 20, and 21 characters.
+            </p>
+          </div>
+
+          <div class="question-grid">
+            <label>What is the minimum value?</label>
+            <label>What is the maximum value?</label>
+            <label>What happens directly below the minimum?</label>
+            <label>What happens directly above the maximum?</label>
+          </div>
+        </section>
+
+        <section id="testing-types">
+          <p class="label">
+            05 • Testing Types
+          </p>
+
+          <h2>Exploratory and regression testing</h2>
+
+          <h3>Exploratory testing</h3>
+
+          <p>
+            Exploratory testing combines learning, test design,
+            and test execution. The tester investigates the
+            application while adapting tests based on observations.
+          </p>
+
+          <ul>
+            <li>Begin with a testing goal or charter</li>
+            <li>Explore realistic customer behavior</li>
+            <li>Observe unexpected results and risks</li>
+            <li>Take notes and document discoveries</li>
+          </ul>
+
+          <h3>Regression testing</h3>
+
+          <p>
+            Regression testing verifies that existing functionality
+            continues to work after software changes.
+          </p>
+
+          <div class="callout">
+            <strong>Example:</strong>
+
+            <p>
+              After updating the checkout payment screen, test the
+              new behavior and important existing checkout flows.
+            </p>
+          </div>
+        </section>
+
+        <section id="defects">
+          <p class="label">
+            06 • Defect Reporting
+          </p>
+
+          <h2>Write actionable bug reports</h2>
+
+          <p>
+            A strong defect report gives the development team
+            enough information to understand, reproduce, investigate,
+            and resolve an issue.
+          </p>
+
+          <div class="term-grid">
+
+            <div>
+              <strong>Clear title</strong>
+
+              <p>
+                Briefly explain the problem and where it occurs.
+              </p>
+            </div>
+
+            <div>
+              <strong>Environment</strong>
+
+              <p>
+                Include platform, browser, device, build, and
+                environment.
+              </p>
+            </div>
+
+            <div>
+              <strong>Steps to reproduce</strong>
+
+              <p>
+                Provide clear and repeatable numbered steps.
+              </p>
+            </div>
+
+            <div>
+              <strong>Expected result</strong>
+
+              <p>
+                Describe what should have happened.
+              </p>
+            </div>
+
+            <div>
+              <strong>Actual result</strong>
+
+              <p>
+                Describe what actually happened.
+              </p>
+            </div>
+
+            <div>
+              <strong>Evidence</strong>
+
+              <p>
+                Include screenshots, videos, logs, or test data.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="callout">
+            <strong>Example defect title:</strong>
+
+            <p>
+              Checkout — Place Order button remains disabled after
+              entering valid payment information.
+            </p>
+          </div>
+        </section>
+
+        <section id="practice">
+          <p class="label">
+            07 • Practice
+          </p>
+
+          <h2>Design tests for a registration form</h2>
+
+          <p>
+            Imagine a registration form containing first name,
+            last name, email, password, confirm password, and a
+            Create Account button.
+          </p>
+
+          <p>
+            Write at least eight tests that include positive,
+            negative, boundary, validation, and usability coverage.
+          </p>
+
+          <label
+            class="sr-only"
+            for="manualPracticeAnswer"
+          >
+            Write your manual testing ideas
+          </label>
+
+          <textarea
+            id="manualPracticeAnswer"
+            rows="9"
+            placeholder="Write your test scenarios here..."
+            style="
+              width: 100%;
+              padding: 15px;
+              border: 1px solid #dfe6ef;
+              border-radius: 12px;
+              resize: vertical;
+            "
+          ></textarea>
+        </section>
+
+        <section id="quiz">
+          <p class="label">
+            08 • Knowledge Check
+          </p>
+
+          <h2>Check your understanding</h2>
+
+          <form
+            class="quiz"
+            id="manualQuizForm"
+          >
+
+            <fieldset>
+              <legend>
+                1. What is the difference between a test scenario
+                and a test case?
+              </legend>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q1"
+                  value="a"
+                >
+                There is no difference
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q1"
+                  value="b"
+                >
+                A scenario is high-level, while a test case
+                contains detailed steps and expected results
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q1"
+                  value="c"
+                >
+                A test scenario is always automated
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>
+                2. Which values should be tested when the minimum
+                password length is 8?
+              </legend>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q2"
+                  value="a"
+                >
+                Only 8 characters
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q2"
+                  value="b"
+                >
+                7, 8, and 9 characters
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q2"
+                  value="c"
+                >
+                Only 20 characters
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>
+                3. What is the purpose of regression testing?
+              </legend>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q3"
+                  value="a"
+                >
+                Verify that existing functionality still works
+                after changes
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q3"
+                  value="b"
+                >
+                Test only newly created features
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="q3"
+                  value="c"
+                >
+                Replace defect reporting
+              </label>
+            </fieldset>
+
+            <button type="submit">
+              Check answers
+            </button>
+
+            <div
+              class="quiz-result"
+              id="manualQuizResult"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+          </form>
+        </section>
+
+        <section
+          class="lesson-completion"
+          id="complete"
+        >
+          <h2>Complete This Lesson</h2>
+
+          <p>
+            Finished reviewing Manual Testing Essentials and the
+            knowledge check? Mark the lesson complete to save your
+            progress.
+          </p>
+
+          <button
+            class="complete-button"
+            id="completeManualLessonButton"
+            type="button"
+          >
+            Mark Lesson Complete
+          </button>
+
+          <p
+            class="completion-message"
+            id="manualCompletionMessage"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </section>
+
+      </article>
+    </div>
+
+  </main>
+
+  <script src="../script.js"></script>
+
+  <script>
+    (() => {
+      const quizForm =
+        document.getElementById("manualQuizForm");
+
+      const quizResult =
+        document.getElementById("manualQuizResult");
+
+      if (!quizForm || !quizResult) {
+        return;
+      }
+
+      quizForm.addEventListener(
+        "submit",
+        (event) => {
+          event.preventDefault();
+
+          const formData =
+            new FormData(quizForm);
+
+          const score =
+            (formData.get("q1") === "b" ? 1 : 0) +
+            (formData.get("q2") === "b" ? 1 : 0) +
+            (formData.get("q3") === "a" ? 1 : 0);
+
+          quizResult.classList.add("show");
+
+          if (score === 3) {
+            quizResult.textContent =
+              "Excellent — 3/3 correct! You’re ready to complete the lesson.";
+
+            quizResult.style.color = "#13743c";
+            quizResult.style.background = "#e9f9f0";
+          } else {
+            quizResult.textContent =
+              `You scored ${score}/3. Review the lesson and try again.`;
+
+            quizResult.style.color = "#a12828";
+            quizResult.style.background = "#fff0f0";
+          }
+        }
+      );
+    })();
+  </script>
+
+  <script>
+    (() => {
+      const storageKey =
+        "qapathlab-manual-testing-complete";
+
+      const completeButton =
+        document.getElementById(
+          "completeManualLessonButton"
+        );
+
+      const completionMessage =
+        document.getElementById(
+          "manualCompletionMessage"
+        );
+
+      const progressText =
+        document.getElementById(
+          "manualProgressText"
+        );
+
+      const progressBar =
+        document.getElementById(
+          "manualProgressBar"
+        );
+
+      const progressTrack =
+        document.getElementById(
+          "manualProgressTrack"
+        );
+
+      if (!completeButton || !completionMessage) {
+        return;
+      }
+
+      function updateLessonProgress(progress) {
+        if (progressText) {
+          progressText.textContent =
+            `${progress}% complete`;
+        }
+
+        if (progressBar) {
+          progressBar.style.width =
+            `${progress}%`;
+        }
+
+        if (progressTrack) {
+          progressTrack.setAttribute(
+            "aria-valuenow",
+            String(progress)
+          );
+        }
+      }
+
+      function displayCompletedState() {
+        completeButton.textContent =
+          "Lesson Completed ✓";
+
+        completeButton.classList.add(
+          "completed"
+        );
+
+        completeButton.disabled = true;
+
+        completionMessage.textContent =
+          "Great work! Your Manual Testing progress has been saved.";
+
+        updateLessonProgress(40);
+      }
+
+      const lessonCompleted =
+        localStorage.getItem(storageKey) === "true";
+
+      if (lessonCompleted) {
+        displayCompletedState();
+      } else {
+        updateLessonProgress(20);
+      }
+
+      completeButton.addEventListener(
+        "click",
+        () => {
+          localStorage.setItem(
+            storageKey,
+            "true"
+          );
+
+          displayCompletedState();
+        }
+      );
+    })();
+  </script>
+
+</body>
+</html>

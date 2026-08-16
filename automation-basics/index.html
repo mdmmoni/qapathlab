@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn test automation fundamentals, Playwright, Selenium, Git, CI/CD, and AI-assisted QA with QAPathLab.">
+  <title>Automation Basics | QAPathLab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+  <header class="lesson-header">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="QAPathLab home">
+        <a class="brand" href="../index.html" aria-label="QAPathLab home">
+  <img
+    class="brand-logo"
+    src="../assets/qapathlab-logo.svg"
+    alt="QAPathLab"
+  >
+</a>
+      </a>
+      <a class="back-link" href="../index.html">← Back to home</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="lesson-hero">
+      <div class="container lesson-hero-grid">
+        <div>
+          <p class="label">Automation Basics • Lesson 4</p>
+          <h1>Build Your First Automation Strategy</h1>
+          <p class="hero-copy">
+            Learn what to automate, how modern testing tools work, and how automated
+            checks support reliable delivery without replacing thoughtful testing.
+          </p>
+          <div class="lesson-meta">
+            <span>⏱ 35 minutes</span>
+            <span>● Intermediate</span>
+            <span>⚙️ Practice included</span>
+          </div>
+        </div>
+
+        <aside class="progress-card">
+          <small>COURSE PROGRESS</small>
+          <h3>Lesson 4 of 5</h3>
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Course progress"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="80"
+          >
+            <div style="width: 80%"></div>
+          </div>
+          <p>80% complete after this lesson</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container lesson-layout">
+      <nav class="lesson-nav" aria-label="Lesson sections">
+        <strong>In this lesson</strong>
+        <a href="#purpose">Why automate?</a>
+        <a href="#selection">What to automate</a>
+        <a href="#tools">Playwright and Selenium</a>
+        <a href="#design">Reliable test design</a>
+        <a href="#pipeline">Git and CI/CD</a>
+        <a href="#ai">AI-assisted testing</a>
+        <a href="#practice">Practice</a>
+        <a href="#quiz">Knowledge check</a>
+      </nav>
+
+      <article class="lesson-content">
+        <section id="purpose">
+          <p class="label">01 • Purpose</p>
+          <h2>Why do teams automate tests?</h2>
+          <p>
+            Automation executes repeatable checks quickly and consistently. It helps
+            teams detect regressions, validate important workflows, and receive fast
+            feedback when software changes.
+          </p>
+          <div class="callout">
+            <strong>Automation supports testing—it does not replace testers.</strong>
+            <p>
+              Humans still explore, assess usability, investigate risks, interpret
+              failures, and decide what quality means for the customer.
+            </p>
+          </div>
+        </section>
+
+        <section id="selection">
+          <p class="label">02 • Test Selection</p>
+          <h2>Choose valuable candidates</h2>
+          <p>Good automation candidates are stable, repeatable, and valuable to run frequently.</p>
+          <div class="term-grid">
+            <div><strong>Automate</strong><p>Critical paths, regression checks, data-driven tests, and cross-browser checks.</p></div>
+            <div><strong>Consider carefully</strong><p>Frequently changing interfaces or scenarios with complicated setup.</p></div>
+            <div><strong>Keep exploratory</strong><p>New features, visual judgment, usability, and unexpected behavior.</p></div>
+            <div><strong>Prioritize risk</strong><p>Customer impact, business importance, failure frequency, and execution cost.</p></div>
+          </div>
+        </section>
+
+        <section id="tools">
+          <p class="label">03 • Tools</p>
+          <h2>Playwright and Selenium</h2>
+          <p>
+            Both tools automate browser interactions. The right choice depends on the
+            product, team skills, browser requirements, and existing test ecosystem.
+          </p>
+          <ul>
+            <li><strong>Playwright:</strong> modern browser automation, auto-waiting, tracing, and multi-browser support.</li>
+            <li><strong>Selenium:</strong> mature WebDriver ecosystem with broad language and browser support.</li>
+            <li><strong>API testing:</strong> validates services faster and below the user-interface layer.</li>
+            <li><strong>Mobile tools:</strong> Appium and platform tools support native mobile automation.</li>
+          </ul>
+        </section>
+
+        <section id="design">
+          <p class="label">04 • Test Design</p>
+          <h2>Create reliable automated checks</h2>
+          <div class="question-grid">
+            <label>Use stable, user-facing selectors</label>
+            <label>Keep each test focused and independent</label>
+            <label>Wait for observable conditions—not fixed delays</label>
+            <label>Collect logs, screenshots, traces, and videos</label>
+          </div>
+          <h3>Avoid flaky tests</h3>
+          <p>
+            A flaky test passes and fails without a meaningful product change. Common
+            causes include timing problems, shared data, unstable selectors, test-order
+            dependencies, and inconsistent environments.
+          </p>
+        </section>
+
+        <section id="pipeline">
+          <p class="label">05 • Delivery Workflow</p>
+          <h2>Connect tests to Git and CI/CD</h2>
+          <p>
+            Git records changes to test code. A CI/CD pipeline can install dependencies,
+            run checks, publish results, and prevent risky changes from moving forward.
+          </p>
+          <div class="callout">
+            <strong>Typical pipeline</strong>
+            <p>Developer opens a pull request → build starts → automated checks run → results are reported → team reviews failures.</p>
+          </div>
+        </section>
+
+        <section id="ai">
+          <p class="label">06 • AI Assistance</p>
+          <h2>Use AI with human review</h2>
+          <p>
+            AI can help generate test ideas, draft code, explain failures, and summarize
+            results. A QA engineer must still validate accuracy, security, maintainability,
+            and whether the test proves meaningful behavior.
+          </p>
+          <ul>
+            <li>Never paste secrets or private customer data into an unapproved tool.</li>
+            <li>Review generated assertions and selectors before committing code.</li>
+            <li>Run and debug every generated test.</li>
+            <li>Treat AI output as a draft—not verified truth.</li>
+          </ul>
+        </section>
+
+        <section id="practice">
+          <p class="label">07 • Practice</p>
+          <h2>Plan a small automation suite</h2>
+          <p>
+            Imagine an online ordering application. Select five tests for an initial
+            automation suite. For each one, describe its value, required data, expected
+            result, and whether it should run on every pull request or nightly.
+          </p>
+          <label class="sr-only" for="practiceNotes">Your automation plan</label>
+          <textarea
+            id="practiceNotes"
+            rows="10"
+            style="width:100%;padding:15px;border:1px solid #dfe6ef;border-radius:12px;font:inherit"
+            placeholder="1. Login with a valid account — protects a critical path — run on every pull request..."
+          ></textarea>
+        </section>
+
+        <section id="quiz">
+          <p class="label">08 • Knowledge Check</p>
+          <h2>Check your understanding</h2>
+          <form class="quiz" id="quizForm">
+            <fieldset>
+              <legend>1. Which test is usually a strong automation candidate?</legend>
+              <label><input type="radio" name="q1" value="a"> A stable critical checkout regression run frequently</label>
+              <label><input type="radio" name="q1" value="b"> A one-time visual brainstorming session</label>
+              <label><input type="radio" name="q1" value="c"> An unfinished interface changing every hour</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>2. What is a common cause of flaky UI tests?</legend>
+              <label><input type="radio" name="q2" value="a"> Clear expected results</label>
+              <label><input type="radio" name="q2" value="b"> Fixed delays and unstable selectors</label>
+              <label><input type="radio" name="q2" value="c"> Independent test data</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>3. How should a QA engineer use AI-generated test code?</legend>
+              <label><input type="radio" name="q3" value="a"> Commit it immediately without running it</label>
+              <label><input type="radio" name="q3" value="b"> Assume every assertion is correct</label>
+              <label><input type="radio" name="q3" value="c"> Review, run, debug, and validate its testing value</label>
+            </fieldset>
+
+            <button type="submit">Check answers</button>
+            <div class="quiz-result" id="quizResult" role="status" aria-live="polite"></div>
+          </form>
+        </section>
+      </article>
+    </div>
+
+    <section class="lesson-completion">
+      <h2>Complete This Lesson</h2>
+      <p>
+        Finished Automation Basics and the knowledge check?
+        Mark the lesson complete to save your progress.
+      </p>
+      <button class="complete-button" id="completeLessonButton" type="button">
+        Mark Lesson Complete
+      </button>
+      <p class="completion-message" id="completionMessage" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const storageKey = "qapathlab-automation-basics-complete";
+      const notesKey = "qapathlab-automation-basics-notes";
+      const quizForm = document.getElementById("quizForm");
+      const quizResult = document.getElementById("quizResult");
+      const completeButton = document.getElementById("completeLessonButton");
+      const completionMessage = document.getElementById("completionMessage");
+      const practiceNotes = document.getElementById("practiceNotes");
+
+      function showCompletedState() {
+        completeButton.textContent = "Lesson Completed ✓";
+        completeButton.classList.add("completed");
+        completionMessage.textContent = "Great work! Your course progress is now 80%.";
+      }
+
+      if (localStorage.getItem(storageKey) === "true") {
+        showCompletedState();
+      }
+
+      const savedNotes = localStorage.getItem(notesKey);
+      if (savedNotes) {
+        practiceNotes.value = savedNotes;
+      }
+
+      practiceNotes.addEventListener("input", () => {
+        localStorage.setItem(notesKey, practiceNotes.value);
+      });
+
+      quizForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(quizForm);
+        const score =
+          (data.get("q1") === "a" ? 1 : 0) +
+          (data.get("q2") === "b" ? 1 : 0) +
+          (data.get("q3") === "c" ? 1 : 0);
+
+        quizResult.classList.add("show");
+        quizResult.textContent =
+          score === 3
+            ? "Excellent — 3/3 correct! You’re ready to complete the lesson."
+            : `You scored ${score}/3. Review the lesson and try again.`;
+      });
+
+      completeButton.addEventListener("click", () => {
+        localStorage.setItem(storageKey, "true");
+        showCompletedState();
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="140" viewBox="0 0 620 140" role="img" aria-labelledby="title desc">
+  <title id="title">QAPathLab Pathfinder logo</title>
+  <desc id="desc">A circular route with connected test nodes and a checkmark beside the QAPathLab wordmark.</desc>
+  <defs>
+    <linearGradient id="pathGradient" x1="20" y1="20" x2="122" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F6FED"/>
+      <stop offset="1" stop-color="#1FAE5B"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 8)">
+    <circle cx="62" cy="62" r="51" fill="#F5F8FC" stroke="#10233F" stroke-width="7"/>
+    <path d="M34 75C34 48 49 36 67 36c16 0 24 10 24 22 0 15-12 23-27 23H48" fill="none" stroke="url(#pathGradient)" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="34" cy="75" r="7" fill="#2F6FED"/>
+    <circle cx="68" cy="36" r="7" fill="#1FAE5B"/>
+    <circle cx="92" cy="58" r="7" fill="#2F6FED"/>
+    <path d="m48 82 10 10 22-25" fill="none" stroke="#1FAE5B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="140" y="88" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2">
+    <tspan fill="#10233F">QA</tspan><tspan fill="#1FAE5B">Path</tspan><tspan fill="#10233F">Lab</tspan>
+  </text>
+  <text x="143" y="116" fill="#5E6B80" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">LEARN • TEST • ADVANCE</text>
+</svg>
