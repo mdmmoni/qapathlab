@@ -1542,4 +1542,40 @@ textarea:focus-visible {
     display: inline-block;
     margin-inline: 5px;
   }
+  .brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand-image {
+  display: block;
+  width: 245px;
+  height: auto;
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .brand-image {
+    width: 205px;
+  }
+}
+
+@media (max-width: 430px) {
+  .brand-image {
+    width: 170px;
+  }
+}
+}
+.brand-image {
+  display: block;
+  width: 245px;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  .brand-image {
+    width: 200px;
+  }
 }

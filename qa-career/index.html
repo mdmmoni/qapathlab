@@ -3,11 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Build your QA resume, portfolio, LinkedIn profile, interview strategy, and job-search plan with QAPathLab.">
+
   <title>Build Your QA Career | QAPathLab</title>
+  <meta name="description" content="Build your QA resume, portfolio, LinkedIn profile, interview strategy, and job-search plan with QAPathLab.">
+  <meta name="author" content="QAPathLab">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://qapathlab.com/qa-career/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="QAPathLab">
+  <meta property="og:url" content="https://qapathlab.com/qa-career/">
+  <meta property="og:title" content="Build Your QA Career | QAPathLab">
+  <meta property="og:description" content="Build your QA resume, portfolio, LinkedIn profile, interview strategy, and job-search plan with QAPathLab.">
+  <meta property="og:image" content="https://qapathlab.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Build Your QA Career | QAPathLab">
+  <meta name="twitter:description" content="Build your QA resume, portfolio, LinkedIn profile, interview strategy, and job-search plan with QAPathLab.">
+  <meta name="twitter:image" content="https://qapathlab.com/assets/og-image.png">
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="../styles.css">
 </head>
 
@@ -43,15 +69,16 @@
           <h3>Lesson 5 of 5</h3>
           <div
             class="progress-track"
+            id="careerProgressTrack"
             role="progressbar"
             aria-label="Course progress"
             aria-valuemin="0"
             aria-valuemax="100"
-            aria-valuenow="100"
+            aria-valuenow="80"
           >
-            <div style="width: 100%"></div>
+            <div id="careerProgressBar" style="width: 80%"></div>
           </div>
-          <p>100% complete after this lesson</p>
+          <p id="careerProgressText">80% complete</p>
         </aside>
       </div>
     </section>
@@ -249,6 +276,15 @@
       const completeButton = document.getElementById("completeLessonButton");
       const completionMessage = document.getElementById("completionMessage");
       const practiceNotes = document.getElementById("practiceNotes");
+      const progressText = document.getElementById("careerProgressText");
+      const progressBar = document.getElementById("careerProgressBar");
+      const progressTrack = document.getElementById("careerProgressTrack");
+
+      function updateLessonProgress(progress) {
+        if (progressText) progressText.textContent = `${progress}% complete`;
+        if (progressBar) progressBar.style.width = `${progress}%`;
+        if (progressTrack) progressTrack.setAttribute("aria-valuenow", String(progress));
+      }
 
       function showCompletedState() {
         if (!completeButton || !completionMessage) return;
@@ -257,10 +293,13 @@
         completeButton.disabled = true;
         completionMessage.textContent =
           "Congratulations! You completed the QAPathLab learning journey — 100%.";
+        updateLessonProgress(100);
       }
 
       if (localStorage.getItem(storageKey) === "true") {
         showCompletedState();
+      } else {
+        updateLessonProgress(80);
       }
 
       if (practiceNotes) {
