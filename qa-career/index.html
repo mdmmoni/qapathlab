@@ -15,13 +15,7 @@
   <header class="lesson-header">
     <div class="container">
       <a class="brand" href="../index.html" aria-label="QAPathLab home">
-        <a class="brand" href="../index.html" aria-label="QAPathLab home">
-  <img
-    class="brand-logo"
-    src="../assets/qapathlab-logo.svg"
-    alt="QAPathLab"
-  >
-</a>
+        <img class="brand-logo" src="../assets/qapathlab-logo.svg" alt="QAPathLab">
       </a>
       <a class="back-link" href="../index.html">← Back to home</a>
     </div>
@@ -73,6 +67,7 @@
         <a href="#search">Job search</a>
         <a href="#practice">Career plan</a>
         <a href="#quiz">Knowledge check</a>
+        <a href="#complete">Complete lesson</a>
       </nav>
 
       <article class="lesson-content">
@@ -227,21 +222,23 @@
             <div class="quiz-result" id="quizResult" role="status" aria-live="polite"></div>
           </form>
         </section>
+
+        <section class="lesson-completion" id="complete">
+          <h2>Complete the QAPathLab Course</h2>
+          <p>
+            Finished the career lesson and knowledge check? Mark this lesson complete
+            to finish all five learning tracks.
+          </p>
+          <button class="complete-button" id="completeLessonButton" type="button">
+            Complete the Course
+          </button>
+          <p class="completion-message" id="completionMessage" role="status" aria-live="polite"></p>
+        </section>
       </article>
     </div>
-
-    <section class="lesson-completion">
-      <h2>Complete the QAPathLab Course</h2>
-      <p>
-        Finished the career lesson and knowledge check? Mark this lesson complete
-        to finish all five learning tracks.
-      </p>
-      <button class="complete-button" id="completeLessonButton" type="button">
-        Complete the Course
-      </button>
-      <p class="completion-message" id="completionMessage" role="status" aria-live="polite"></p>
-    </section>
   </main>
+
+  <script src="../script.js"></script>
 
   <script>
     (() => {
@@ -254,43 +251,59 @@
       const practiceNotes = document.getElementById("practiceNotes");
 
       function showCompletedState() {
+        if (!completeButton || !completionMessage) return;
         completeButton.textContent = "Course Completed ✓";
         completeButton.classList.add("completed");
-        completionMessage.textContent = "Congratulations! You completed the QAPathLab learning journey — 100%.";
+        completeButton.disabled = true;
+        completionMessage.textContent =
+          "Congratulations! You completed the QAPathLab learning journey — 100%.";
       }
 
       if (localStorage.getItem(storageKey) === "true") {
         showCompletedState();
       }
 
-      const savedNotes = localStorage.getItem(notesKey);
-      if (savedNotes) {
-        practiceNotes.value = savedNotes;
+      if (practiceNotes) {
+        const savedNotes = localStorage.getItem(notesKey);
+        if (savedNotes) {
+          practiceNotes.value = savedNotes;
+        }
+        practiceNotes.addEventListener("input", () => {
+          localStorage.setItem(notesKey, practiceNotes.value);
+        });
       }
 
-      practiceNotes.addEventListener("input", () => {
-        localStorage.setItem(notesKey, practiceNotes.value);
-      });
+      if (completeButton) {
+        completeButton.addEventListener("click", () => {
+          localStorage.setItem(storageKey, "true");
+          showCompletedState();
+        });
+      }
 
-      quizForm.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const data = new FormData(quizForm);
-        const score =
-          (data.get("q1") === "c" ? 1 : 0) +
-          (data.get("q2") === "b" ? 1 : 0) +
-          (data.get("q3") === "b" ? 1 : 0);
+      if (quizForm && quizResult) {
+        quizForm.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const formData = new FormData(quizForm);
+          const score =
+            (formData.get("q1") === "c" ? 1 : 0) +
+            (formData.get("q2") === "b" ? 1 : 0) +
+            (formData.get("q3") === "b" ? 1 : 0);
 
-        quizResult.classList.add("show");
-        quizResult.textContent =
-          score === 3
-            ? "Excellent — 3/3 correct! You’re ready to complete the course."
-            : `You scored ${score}/3. Review the lesson and try again.`;
-      });
+          quizResult.classList.add("show");
 
-      completeButton.addEventListener("click", () => {
-        localStorage.setItem(storageKey, "true");
-        showCompletedState();
-      });
+          if (score === 3) {
+            quizResult.textContent =
+              "Excellent — 3/3 correct! You’re ready to complete the lesson.";
+            quizResult.style.color = "#13743c";
+            quizResult.style.background = "#e9f9f0";
+          } else {
+            quizResult.textContent =
+              `You scored ${score}/3. Review the lesson and try again.`;
+            quizResult.style.color = "#a12828";
+            quizResult.style.background = "#fff0f0";
+          }
+        });
+      }
     })();
   </script>
 </body>
